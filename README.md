@@ -21,18 +21,6 @@
   <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExbTMyeG4yeWRtaTdyaGxvcndyNm8wOHdiMHZjN2lrbHV5aDNzczNqNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/wv1RNuvWMjQ10bzExO/giphy.gif" width="600" height="300"/>
 </div>
 
----
-
-### :man_technologist: About Me :
-
-- :telescope: На данный момент погружен в рабочие процессы, стараюсь оставлять время для изучения новых технологий 
-
-- :seedling: Вкатываюсь в английский и стройку :)
-
-- :zap: В свободное время играю в тенис и навожу нетворкинг 
-
-  
----
 
 ### :hammer_and_wrench: Languages and Tools :
 
